@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "backups": [
+    {
+      "id": "20261208T133841Z_auto_9cbc4b0",
+      "path": "Sedikit",
+      "backupPath": "_yutamods-admin/backups/Sedikit/20261208T133841Z_auto_9cbc4b0.json",
+      "type": "auto",
+      "trigger": "editor-save",
+      "createdAt": "2026-12-08T13:38:41.117Z",
+      "sourceSha": "9cbc4b06804ba45af67682e55bdda17d813a828d",
+      "size": 11095
+    }
+  ]
+}
