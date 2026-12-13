@@ -386,6 +386,24 @@
       "download_button_text": "Download ",
       "icon": "https://cdn.phototourl.com/anon/2026-12-10-d028de8a-e97f-435e-af86-47edc0b18d1c.webp",
       "download_url": "https://move2link.co/291ce99"
+    },
+    {
+      "id": "Pixiv",
+      "name": "Pixiv",
+      "category": "Tools",
+      "version": "6.205.0",
+      "size": "41.02Mb",
+      "rating": "4.2",
+      "download_button_text": "Download",
+      "icon": "https://i.https://i.ibb.co.com/bjg2GPqP/IMG-20261213-WA0011-1.jpg",
+      "screenshot": "https://i.ibb.co.com/Hfpn01cX/IMG-20261213-WA0013.jpg",
+      "download_url": "https://move2link.co/2289b83",
+      "description": "Cari referensi gambar mu Disini",
+      "features": [
+        "No iklan",
+        "All fitur unlock",
+        "Bisa login google"
+      ]
     }
   ]
 }
