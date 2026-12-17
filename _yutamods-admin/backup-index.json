@@ -130,6 +130,16 @@
       "createdAt": "2026-12-17T06:09:58.230Z",
       "sourceSha": "00b425d5bea1aa8d3f06ad61bc6470d783eeb024",
       "size": 14624
+    },
+    {
+      "id": "20261217T061246Z_auto_c82dcdc",
+      "path": "Sedikit",
+      "backupPath": "_yutamods-admin/backups/Sedikit/20261217T061246Z_auto_c82dcdc.json",
+      "type": "auto",
+      "trigger": "editor-save",
+      "createdAt": "2026-12-17T06:12:46.783Z",
+      "sourceSha": "c82dcdcf8fb20a8e2240d18cbd0f8ec797a7c5fc",
+      "size": 14981
     }
   ]
 }
