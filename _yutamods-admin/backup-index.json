@@ -2,16 +2,6 @@
   "version": 1,
   "backups": [
     {
-      "id": "20261210T150457Z_auto_2a4c576",
-      "path": "Sedikit",
-      "backupPath": "_yutamods-admin/backups/Sedikit/20261210T150457Z_auto_2a4c576.json",
-      "type": "auto",
-      "trigger": "editor-save",
-      "createdAt": "2026-12-10T15:04:57.252Z",
-      "sourceSha": "2a4c5767c83cc18d4d26ccf1adeff93263747048",
-      "size": 12000
-    },
-    {
       "id": "20261211T140259Z_auto_b2c5947",
       "path": "Sedikit",
       "backupPath": "_yutamods-admin/backups/Sedikit/20261211T140259Z_auto_b2c5947.json",
@@ -200,6 +190,16 @@
       "createdAt": "2026-12-18T15:26:46.032Z",
       "sourceSha": "067df10e32627a5a2dffb4faeed099530c77b383",
       "size": 16334
+    },
+    {
+      "id": "20261219T121808Z_auto_e05c6b5",
+      "path": "Sedikit",
+      "backupPath": "_yutamods-admin/backups/Sedikit/20261219T121808Z_auto_e05c6b5.json",
+      "type": "auto",
+      "trigger": "editor-save",
+      "createdAt": "2026-12-19T12:18:08.760Z",
+      "sourceSha": "e05c6b5b41f69d2ff2429430adc3ae1f6dfe3f44",
+      "size": 17097
     }
   ]
 }
