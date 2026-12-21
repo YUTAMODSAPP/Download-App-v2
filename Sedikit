@@ -473,6 +473,23 @@
         "No Iklan ",
         "Full FHD"
       ]
+    },
+    {
+      "id": "Tapas",
+      "name": "Tapas",
+      "category": "Hiburan/Baca",
+      "version": "7.13.1",
+      "size": "28.97",
+      "rating": "3,8",
+      "download_button_text": "Download",
+      "icon": "https://i.ibb.co.com/q3PgMDYs/IMG-20261221-WA0023.jpg",
+      "screenshot": "https://i.ibb.co.com/q3PgMDYs/IMG-20261221-WA0023.jpg",
+      "download_url": "https://filefo.com/f/MYqzpUjnVo",
+      "description": "Baca manhua, novel. Girl Love, Boy love Dll,",
+      "features": [
+        "Semua epesode terbuka",
+        "Tidak perlu login"
+      ]
     }
   ]
 }
