@@ -76,22 +76,6 @@
       "download_button_text": "DOWNLOAD APK"
     },
     {
-      "id": "Count-Masters",
-      "name": "Count Masters",
-      "category": "Game / Casual",
-      "icon": "https://cdn.phototourl.com/anon/2026-12-03-576638cf-71f8-49dd-aa79-1cba48f92051.jpg",
-      "rating": "4.6",
-      "size": "",
-      "version": "Terbaru",
-      "description": "Game crowd runner dengan mekanik menggandakan karakter. Versi mod memberikan unlimited money.",
-      "features": [
-        "✓ Unlimited Money"
-      ],
-      "screenshot": "",
-      "download_url": "https://move2link.co/2d35ba8",
-      "download_button_text": "DOWNLOAD APK"
-    },
-    {
       "id": "My-Talking-Angela-2",
       "name": "My Talking Angela 2",
       "category": "Game / Simulation",
@@ -490,6 +474,25 @@
         "Semua epesode terbuka",
         "Tidak perlu login"
       ]
+    },
+    {
+      "id": "ZArchiver-Pro-Y",
+      "name": "ZArchiver Pro Y",
+      "category": "Tools",
+      "version": "1.0.10",
+      "size": "4 Mb",
+      "rating": "4.5",
+      "description": "Versi Pro lebih unggul dalam kecepatan dan kenyamanan.",
+      "features": [
+        "No Iklan",
+        "Multithreading – Mempercepat proses kompresi dengan memanfaatkan multi-core CPU.",
+        "Preview gambar – Melihat gambar langsung dari dalam arsip tanpa ekstraksi.",
+        "Simpan password – Menyimpan kata sandi arsip terenkripsi.",
+        "Edit arsip langsung – Menambah, menghapus, dan mengubah file tanpa perlu ekstraksi.",
+        "Pilihan tema – Mendukung tampilan terang dan gelap."
+      ],
+      "icon": "https://i.ibb.co.com/N6851tNW/IMG-20261222-WA0003.jpg",
+      "download_url": "https://move2link.co/6e0e7ce"
     }
   ]
 }
