@@ -1,0 +1,822 @@
+{
+  "Apps": [
+    {
+      "id": "Trebedit-Premium",
+      "name": "Trebedit Premium",
+      "category": "Tools",
+      "icon": "https://i.ibb.co.com/RTjTNhLX/Screenshot-20261001-162353.jpg",
+      "rating": "3.9",
+      "size": "13 MB",
+      "version": "Terbaru",
+      "description": "Trebedit Premium dengan fitur Pro terbuka. Editor kode ringan untuk Android dengan pengalaman tanpa iklan dan fitur tambahan.",
+      "features": [
+        "✓ Premium Unlocked",
+        "✓ No Ads",
+        "✓ Unlimited Testing",
+        "✓ Membuka layar penuh",
+        "✓ Saran font unlock"
+      ],
+      "screenshot": "https://i.ibb.co.com/xtB9GzHf/IMG-20261001-WA0015.jpg",
+      "download_url": "https://move2link.co/aefa315",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Donghuaflix",
+      "name": "Donghuaflix",
+      "category": "Streaming",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-03-d174b4f0-75c4-4e37-b589-bb620e6ad5ba.jpg",
+      "rating": "Belum ada rating",
+      "size": "13 MB",
+      "version": "Terbaru",
+      "description": "Nonton Donghua tanpa iklan sepuasnya.",
+      "features": [
+        "✓ Tidak perlu login",
+        "✓ No iklan/No Ads",
+        "✓ Sponsor Block"
+      ],
+      "screenshot": "https://images.example.com/youtube-screenshot.jpg",
+      "download_url": "https://move2link.co/4b59de0",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Anibiplay",
+      "name": "Anibiplay",
+      "category": "Streaming",
+      "icon": "https://i.ibb.co.com/KjqDSYRx/Screenshot-20261203-194433.jpg",
+      "rating": "3.7",
+      "size": "17 MB",
+      "version": "last",
+      "description": "Nonton anime dan donghua dalam satu aplikasi.",
+      "features": [
+        "✓ Ad-Free Experience",
+        "✓ Dark Theme",
+        "✓ Sponsor Block",
+        "✓ Return Dislike Count",
+        "✓ Custom Background"
+      ],
+      "screenshot": "https://images.example.com/youtube-screenshot.jpg",
+      "download_url": "https://move2link.co/73900b8",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Subway-Surfers",
+      "name": "Subway Surfers",
+      "category": "Game / Arcade",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-17-ac5c284a-eabc-491e-a3e7-84b8ee96121a.jpg",
+      "rating": "4.6",
+      "size": "212 MB",
+      "version": "Terbaru",
+      "description": "Game endless runner seru. Versi mod memberikan unlimited coins dan keys serta membuka semua karakter dan papan.",
+      "features": [
+        "✓ Unlimited Coins & Keys",
+        "✓ Unlock Semua Karakter/Papan"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/b0f949b",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "My-Talking-Angela-2",
+      "name": "My Talking Angela 2",
+      "category": "Game / Simulation",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-17-f376b775-76fd-4517-9d7b-5d536779fb32.jpg",
+      "rating": "4.5",
+      "size": "230 MB",
+      "version": "Terbaru",
+      "description": "Game simulasi merawat Angela. Versi mod memberikan unlimited coins dan diamonds, free in-app purchases, serta tanpa iklan.",
+      "features": [
+        "✓ Unlimited Coins/Diamonds",
+        "✓ Free In-App Purchases",
+        "✓ No Ads"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/a4ca7ed",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "My-Perfect-Hotel",
+      "name": "My Perfect Hotel",
+      "category": "Game / Simulation",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-17-39ebf3c8-38cd-4118-a19f-1fda053be48d.png",
+      "rating": "4.5",
+      "size": "257 MB",
+      "version": "Terbaru",
+      "description": "Game manajemen hotel. Versi mod memberikan unlimited money untuk mempercepat upgrade dan pengelolaan hotel.",
+      "features": [
+        "✓ Unlimited Money"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/7b5d07b",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Granny",
+      "name": "Granny",
+      "category": "Game / Horror",
+      "icon": "https://stock.wikimini.org/w/images/0/0b/Granny_%28lic%C3%B4ne_du_premier_jeu%29.png",
+      "rating": "4.3",
+      "size": "175 MB",
+      "version": "Terbaru",
+      "description": "Game horror rumah Granny. Versi mod dilengkapi mod menu, god mode, no ads, dan unlimited ammo.",
+      "features": [
+        "✓ Mod Menu",
+        "✓ God Mode",
+        "✓ No Ads",
+        "✓ Unlimited Ammo"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/a0c64a1",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Snake-io",
+      "name": "Snake.io",
+      "category": "Game / Action",
+      "icon": "https://shared.fastly.steamstatic.com/community_assets/images/apps/4363160/1a4e0b44b28921287d51aa697c13857addb53bea.jpg",
+      "rating": "4.1",
+      "size": "102 MB",
+      "version": "Terbaru",
+      "description": "Game snake io online. Versi mod memberikan unlimited coins dan diamonds serta mod menu.",
+      "features": [
+        "✓ Unlimited Coins & Diamonds",
+        "✓ Mod Menu"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/110b541",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Traffic-Rider",
+      "name": "Traffic Rider",
+      "category": "Game / Racing",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-17-f0a3fdcb-c7b7-4852-a25a-b8fd71f7370d.png",
+      "rating": "4.5",
+      "size": "189 MB",
+      "version": "Terbaru",
+      "description": "Game balap motor dengan mode karier. Versi mod memberikan unlimited money/gold, free upgrade, max level, dan no ads.",
+      "features": [
+        "✓ Unlimited Money/Gold",
+        "✓ Free Upgrade",
+        "✓ Max Level",
+        "✓ No Ads"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/af95b60",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Coin-Master",
+      "name": "Coin Master",
+      "category": "Game / Casual",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-17-2472efb9-bdfa-4e14-9256-bc6b981c0fb4.jpg",
+      "rating": "4.7",
+      "size": "124 MB",
+      "version": "Terbaru",
+      "description": "Game kasual spin dan bangun desa. Versi mod mempermudah mendapatkan spins/coins dan membuka item.",
+      "features": [
+        "✓ Spins/Coins Lebih Mudah Didapat",
+        "✓ Item Terbuka"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/afa38a5",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Idle-Miner-Tycoon",
+      "name": "Idle Miner Tycoon",
+      "category": "Game / Simulation",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-17-8ee3b144-2d81-4840-976f-2f1857829540.png",
+      "rating": "4.5",
+      "size": "240 MB",
+      "version": "Terbaru",
+      "description": "Game idle tambang. Versi mod memberikan unlimited coins dan free purchases.",
+      "features": [
+        "✓ Unlimited Coins",
+        "✓ Free Purchases"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/685c910",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "FPS-Strike-Ops",
+      "name": "FPS Strike Ops",
+      "category": "Game / Action",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-03-2f135f79-d48c-4052-8e91-6442bd249075.png",
+      "rating": "4.5",
+      "size": "213 MB",
+      "version": "Terbaru",
+      "description": "Game FPS mobile. Versi mod memberikan unlimited resources.",
+      "features": [
+        "✓ Unlimited Resources"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/5d93c0e",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Stiker-ly",
+      "name": "Stiker.ly",
+      "category": "Tools / Sticker",
+      "icon": "https://i.ibb.co.com/sdqL6HfZ/Screenshot-20261203-202720.jpg",
+      "rating": "Belum ada rating",
+      "size": "119 MB",
+      "version": "Terbaru",
+      "description": "Aplikasi pembuat dan pengelola stiker untuk chat. Versi mod/premium membuka fitur Pro, tanpa iklan, dan tanpa watermark.",
+      "features": [
+        "✓ Premium/Pro Unlocked",
+        "✓ No Ads",
+        "✓ Tanpa Watermark",
+        "✓ Unlimited Pembuatan Stiker",
+        "✓ Buka Semua Pack/Efek"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/6481797",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Ibis-Paint",
+      "name": "Ibis Paint",
+      "category": "Editing / Design",
+      "icon": "https://i.ibb.co.com/tTYqNJbj/Screenshot-20261203-202650.jpg",
+      "rating": "4.5",
+      "size": "149 MB",
+      "version": "Terbaru",
+      "description": "Aplikasi menggambar dan melukis digital. Versi mod/premium membuka fitur Pro, semua brush, tanpa iklan, dan akses materi premium.",
+      "features": [
+        "✓ Premium/Pro Unlocked",
+        "✓ All Brushes Unlocked",
+        "✓ No Ads",
+        "✓ Tanpa Watermark",
+        "✓ Akses Materi Premium"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/95c1f77",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Shinigami",
+      "name": "Shinigami",
+      "category": "Manga / Comic Reader",
+      "icon": "https://i.ibb.co.com/PGxnWSsj/Screenshot-20261203-202730.jpg",
+      "rating": "2.7",
+      "size": "Tidak diketahui",
+      "version": "Terbaru",
+      "description": "Aplikasi baca manga/komik online. Versi mod/premium membuka fitur premium, tanpa iklan, dan pengalaman baca tanpa gangguan.",
+      "features": [
+        "✓ Premium Unlocked",
+        "✓ No Ads",
+        "✓ Akses Fitur Premium",
+        "✓ Buka Semua Koleksi/Chapter yang Tersedia"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/a4417f9",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "super-sus",
+      "name": "Super Sus",
+      "category": "Game / Social Deduction",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-04-28da6c30-60cc-43b8-9b49-17e3d07d08f1.webp",
+      "rating": "4.6",
+      "size": "Tidak diketahui",
+      "version": "Terbaru",
+      "description": "Game deduksi sosial multiplayer. Pemain bekerja sama sebagai kru atau menjalankan peran impostor, menyelesaikan misi, dan mencari tahu siapa yang menjadi impostor.",
+      "features": [
+        "✓ Multiplayer Online",
+        "✓ Beragam Peran dan Mode Permainan",
+        "✓ Misi dan Deduksi Sosial"
+      ],
+      "screenshot": "",
+      "download_url": "https://move2link.co/3c44ca6",
+      "download_button_text": "DOWNLOAD APK"
+    },
+    {
+      "id": "Stickman-Warriors",
+      "name": "Stickman Warriors ",
+      "category": "Game/Pertarungan ",
+      "version": "2.4.0 ",
+      "size": "53 MB",
+      "rating": "Belum ada rating",
+      "description": "Game pertarungan stickman dengan gameplay aksi. Detail fitur mod belum tersedia secara spesifik.",
+      "features": [
+        "✓ Fitur utama tersedia"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-09-c2cb1099-b868-40de-99c5-0d6190c0de0e.webp",
+      "screenshot": "",
+      "download_url": "https://move2link.co/2f60a2a"
+    },
+    {
+      "id": "Idle-Slayer",
+      "name": "Idle Slayer",
+      "category": "Petualangan/RPG",
+      "version": "7.3.21",
+      "size": "121 MB",
+      "rating": "Belum ada rating",
+      "description": "Game petualangan/RPG idle. Detail fitur mod belum tersedia secara spesifik.",
+      "features": [
+        "✓ Fitur utama tersedia"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-09-419d0eb8-8980-4e6b-bbaf-ac80df35022b.webp",
+      "screenshot": "",
+      "download_url": "https://move2link.co/b61cfa4"
+    },
+    {
+      "id": "Merge-Fables",
+      "name": "Merge Fables",
+      "category": "Game/Single Player ",
+      "version": "5.14.0 ",
+      "size": "244 MB",
+      "rating": "Belum ada rating",
+      "description": "Game merge single player. Detail fitur mod belum tersedia secara spesifik.",
+      "features": [
+        "✓ Fitur utama tersedia"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-09-e4345e2d-e36a-4f35-8667-21374af2413d.webp",
+      "screenshot": "",
+      "download_url": "https://move2link.co/e9ad04a"
+    },
+    {
+      "id": "Minecraft",
+      "name": "Minecraft ",
+      "category": "Game/petualangan ",
+      "version": "1.27.0.20",
+      "size": "994 MB",
+      "rating": "Belum ada rating",
+      "description": "Game petualangan sandbox. Detail fitur mod belum tersedia secara spesifik.",
+      "features": [
+        "✓ Fitur utama tersedia"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-11-586fe8ab-d73b-4e9e-a72a-bc7f641edd03.jpg",
+      "screenshot": "",
+      "download_url": "https://move2link.co/10d858b"
+    },
+    {
+      "id": "Minecraft-Java-Edition",
+      "name": "Minecraft Java Edition",
+      "category": "Game/Petualangan ",
+      "version": "1.26.70.3",
+      "size": "900 MB",
+      "rating": "Belum ada rating",
+      "description": "Game petualangan sandbox versi Java Edition. Detail fitur mod belum tersedia secara spesifik.",
+      "features": [
+        "✓ Fitur utama tersedia"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-11-586fe8ab-d73b-4e9e-a72a-bc7f641edd03.jpg",
+      "screenshot": "",
+      "download_url": "https://move2link.co/3cf2679"
+    },
+    {
+      "id": "Grow-Castle",
+      "name": "Grow Castle",
+      "category": "Arcade/Strategi ",
+      "version": "1.51.11",
+      "size": "52 MB",
+      "rating": "Belum ada rating",
+      "description": "Game arcade/strategi pertahanan kastil. Detail fitur mod belum tersedia secara spesifik.",
+      "features": [
+        "✓ Fitur utama tersedia"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-10-e5db6223-e5a0-4b81-97e3-5fe35b3cf46e.png",
+      "screenshot": "",
+      "download_url": "https://move2link.co/12dd6b8"
+    },
+    {
+      "id": "Fight-For-America",
+      "name": "Fight For America",
+      "category": "Strategi ",
+      "version": "3.46.0",
+      "size": "239 MB",
+      "rating": "Belum ada rating",
+      "description": "Game strategi. Detail fitur mod belum tersedia secara spesifik.",
+      "features": [
+        "✓ Fitur utama tersedia"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-10-4afdb4e2-5e71-4b28-85ed-a81059fd3f3b.webp",
+      "screenshot": "",
+      "download_url": "https://move2link.co/c35d921"
+    },
+    {
+      "id": "Epic-Heroes-War-Premium",
+      "name": "Epic Heroes War Premium",
+      "category": "RPG/Strategi ",
+      "version": "1.37.462.11198",
+      "size": "295 MB",
+      "rating": "Belum ada rating",
+      "description": "Game RPG/strategi. Versi premium dengan fitur tambahan.",
+      "features": [
+        "Unlimited Money "
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-10-d028de8a-e97f-435e-af86-47edc0b18d1c.webp",
+      "screenshot": "",
+      "download_url": "https://move2link.co/291ce99"
+    },
+    {
+      "id": "Pixiv",
+      "name": "Pixiv",
+      "category": "Tools",
+      "version": "6.205.0",
+      "size": "41.02Mb",
+      "rating": "4.2",
+      "download_button_text": "Download",
+      "icon": "https://i.ibb.co.com/bjg2GPqP/IMG-20261213-WA0011-1.jpg",
+      "screenshot": "https://i.ibb.co.com/Hfpn01cX/IMG-20261213-WA0013.jpg",
+      "download_url": "https://move2link.co/2289b83",
+      "description": "Cari referensi gambar mu Disini",
+      "features": [
+        "No iklan",
+        "All fitur unlock",
+        "Bisa login google"
+      ]
+    },
+    {
+      "id": "Rush-Royale",
+      "name": "Rush Royale",
+      "category": "strategi ",
+      "version": "v40.0.141354",
+      "size": "259 MB",
+      "rating": "Belum ada rating",
+      "description": "Game strategi pertempuran. Versi mod dengan fitur tambahan.",
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-17-c626d1ea-6103-4280-afcc-5d5ebc30b8f5.webp",
+      "screenshot": "",
+      "download_url": "https://move2link.co/efddd23",
+      "features": [
+        "Unlimited Money "
+      ]
+    },
+    {
+      "id": "Tanks-A-Lot",
+      "name": "Tanks A Lot",
+      "category": "Action ",
+      "version": "10.207",
+      "size": "155 MB",
+      "rating": "Belum ada rating",
+      "description": "Game action tank. Versi mod dengan fitur tambahan.",
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-17-48384e8b-e8b1-4d24-86f1-7e9ae2780887.webp",
+      "screenshot": "",
+      "download_url": "https://move2link.co/a12afb9",
+      "features": [
+        "MOD Menu",
+        "Unlimited Money ",
+        "Unlimited Ammo"
+      ]
+    },
+    {
+      "id": "Capcut-Premium",
+      "name": "Capcut Premium",
+      "category": "Editing",
+      "size": "300 Mb",
+      "rating": "4.2",
+      "download_button_text": "Download",
+      "icon": "https://i.ibb.co.com/KcQ27zvG/icon.webp",
+      "screenshot": "https://i.ibb.co.com/kVm7YgG9/IMG-9115ae59-b94c-49d3-ba1f-2a89ba3489a7.jpg",
+      "download_url": "https://move2link.co/03c27ce",
+      "features": [
+        "Semua Fitur Unlock",
+        "Bisa login",
+        "Tanpa VPN",
+        "Ambil template",
+        "Free/Premium"
+      ],
+      "version": "20.6.0",
+      "description": " CapCut Mod adalah yang membuka fitur Pro secara gratis, menghilangkan watermark/iklan, dan menambah akses efek premium. "
+    },
+    {
+      "id": "Green-Tuber",
+      "name": "GreenTuber",
+      "category": "Streming",
+      "version": "0.2.0.5",
+      "size": "16.06Mb",
+      "rating": "4.5",
+      "download_button_text": "Download",
+      "icon": "https://i.ibb.co.com/Gv91sHDN/IMG-20261218-WA0039.jpg",
+      "screenshot": "https://i.ibb.co.com/RGmMNkpF/IMG-20261218-WA0036.jpg",
+      "download_url": "https://move2link.co/9d32576",
+      "description": "GreenTuber Mod adalah tiruan/klon YouTube (tidak resmi) yang jadi alternatif YouTube/YouTube Music. Bisa nonton video YouTube lama hingga terbaru, plus fitur mod: bebas iklan, background play, pop-up, unduh video, dan kualitas hingga 8K.",
+      "features": [
+        "VIP",
+        "No Iklan ",
+        "Full FHD"
+      ]
+    },
+    {
+      "id": "Tapas",
+      "name": "Tapas",
+      "category": "Hiburan/Baca",
+      "version": "7.13.1",
+      "size": "28.97 MB",
+      "rating": "3.8",
+      "download_button_text": "Download",
+      "icon": "https://i.ibb.co.com/q3PgMDYs/IMG-20261221-WA0023.jpg",
+      "screenshot": "https://i.ibb.co.com/jvKB2rZS/IMG-20261221-WA0024.jpg",
+      "download_url": "https://filefo.com/f/MYqzpUjnVo",
+      "description": "Baca manhua, komic, novel. Girl Love, Boy Love Dll,",
+      "features": [
+        "Semua epesode terbuka",
+        "Tidak perlu login"
+      ]
+    },
+    {
+      "id": "ZArchiver-Pro-Y",
+      "name": "ZArchiver Pro Y",
+      "category": "Tools",
+      "version": "1.0.10",
+      "size": "4 Mb",
+      "rating": "4.3",
+      "description": "Versi Pro lebih unggul dalam kecepatan dan kenyamanan.",
+      "features": [
+        "No Iklan",
+        "Multithreading – Mempercepat proses kompresi dengan memanfaatkan multi-core CPU.",
+        "Preview gambar – Melihat gambar langsung dari dalam arsip tanpa ekstraksi.",
+        "Simpan password – Menyimpan kata sandi arsip terenkripsi.",
+        "Edit arsip langsung – Menambah, menghapus, dan mengubah file tanpa perlu ekstraksi.",
+        "Pilihan tema – Mendukung tampilan terang dan gelap."
+      ],
+      "icon": "https://i.ibb.co.com/N6851tNW/IMG-20261222-WA0003.jpg",
+      "download_url": "https://move2link.co/6e0e7ce",
+      "screenshot": "https://i.ibb.co.com/MDNQZjHX/IMG-20261222-WA0004.jpg"
+    },
+    {
+      "id": "wink",
+      "name": "Wink",
+      "category": "Editor ",
+      "rating": "4.5 (estimasi Play Store)",
+      "size": "107 MB",
+      "version": "Terbaru",
+      "description": "Aplikasi editor video & foto berbasis AI. Mampu meningkatkan kualitas video ke 4K, mempertajam video buram, dan menghapus objek. Cocok untuk konten kreator.",
+      "features": [
+        "✓ Unlimited 4K video enhancement",
+        "✓ All premium AI models and scene-specific fixes",
+        "✓ Exclusive filters and effects",
+        "✓ Watermark-free exports",
+        "✓ Priority processing"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-0c21b5a2-bbe0-491c-b50c-58b0e41672bd.png",
+      "screenshot": "",
+      "download_url": "https://move2link.co/9e27030"
+    },
+    {
+      "id": "Look-Series",
+      "name": "Look Series ",
+      "category": "Hiburan/Tontonan ",
+      "rating": "Belum ada rating",
+      "size": "49 MB",
+      "version": "V4.0.0",
+      "description": "Aplikasi streaming drama pendek (short drama) berlisensi. Katalog mencakup genre romansa, remaja, dan thriller dengan episode singkat. Playback dioptimalkan untuk jaringan seluler.",
+      "features": [
+        "✓ Playback lancar dengan konsumsi data rendah",
+        "✓ Rekomendasi cerdas sesuai selera",
+        "✓ Sinkronisasi progres menonton",
+        "✓ Antarmuka bersih dengan kontrol satu ketuk"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-aec1a021-8f0a-4a33-965c-6499ccd6ec46.webp",
+      "screenshot": "",
+      "download_url": "https://move2link.co/0935f56"
+    },
+    {
+      "id": "Device-info",
+      "name": "Device Info",
+      "category": "Tools",
+      "rating": "4.8",
+      "size": "19 MB",
+      "version": "Terbaru",
+      "description": "Aplikasi informasi perangkat dan monitoring hardware. Menampilkan detail CPU, GPU, RAM, baterai, penyimpanan, sensor, kamera, dan jaringan secara real-time. Mendukung benchmark dan ekspor laporan.",
+      "features": [
+        "✓ Dashboard lengkap (RAM, storage, baterai, CPU)",
+        "✓ Tes hardware & benchmark",
+        "✓ Floating monitor",
+        "✓ Ekspor laporan (TXT/PDF)",
+        "✓ Tanpa tracking & pengumpulan data"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-df282cf1-dd8a-4f40-b97b-3b6a8d3e939c.png",
+      "screenshot": "",
+      "download_url": "https://move2link.co/70cab50"
+    },
+    {
+      "id": "Game-booster",
+      "name": "Game Booster ",
+      "category": "Alat",
+      "rating": "3.5 (estimasi Play Store)",
+      "size": "15 MB",
+      "version": "Terbaru",
+      "description": "Aplikasi pengelola game (game launcher) yang mengumpulkan semua game dalam satu tempat. Dilengkapi generator nickname, statistik penggunaan game, info perangkat, dan pengaturan audio/brightness.",
+      "features": [
+        "✓ Game Launcher",
+        "✓ Nickname Generator",
+        "✓ Game Usage Statistics",
+        "✓ Device Info",
+        "✓ Pengaturan audio & brightness"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-904665a6-0059-4a29-86b4-46f6d26523fc.png",
+      "screenshot": "",
+      "download_url": "https://move2link.co/0440ad6"
+    },
+    {
+      "id": "Winkit",
+      "name": "Winkit",
+      "category": "Editor ",
+      "rating": "4.3",
+      "size": "83 MB",
+      "version": "Terbaru",
+      "description": "Aplikasi AI video & photo enhancer. Fitur utamanya meliputi 4K upscaling, stabilisasi video, penghapusan noise, retouch wajah, dan reshape tubuh. Tersedia untuk pengguna gratis (dengan batasan) dan Pro (berbayar).",
+      "features": [
+        "✓ 4K Upscaler",
+        "✓ AI Repair & Noise Reducer",
+        "✓ Stabilize (anti-shake)",
+        "✓ Face Retouch & Body Reshape",
+        "✓ AI Remover (hapus objek)",
+        "✓ Creative Filters, AI Anime/Cartoon"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-b9c10e06-8c7b-4ec6-b48d-6d30491f8f98.png",
+      "screenshot": "",
+      "download_url": "https://move2link.co/d6044bb"
+    },
+    {
+      "id": "Spotify",
+      "name": "Spotify ",
+      "category": "Denger musik/hiburan ",
+      "rating": "4.5 (estimasi Play Store)",
+      "size": "133 MB",
+      "version": "Terbaru",
+      "description": "Aplikasi streaming musik dan podcast. Pengguna gratis dapat mendengarkan musik dengan iklan, sedangkan Spotify Premium menawarkan pengalaman tanpa iklan, unduhan offline, dan playback on-demand.",
+      "features": [
+        "✓ Dengar tanpa iklan (No Ads)",
+        "✓ Unduh & putar offline",
+        "✓ On-demand playback (putar lagu apa saja)",
+        "✓ Kualitas audio lebih tinggi",
+        "✓ Akses katalog audiobook (di wilayah tertentu)"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-b597ce0c-b962-40c0-8fe6-26f674dcbd47.jpg",
+      "screenshot": "",
+      "download_url": "https://move2link.co/a404d74"
+    },
+    {
+      "id": "Game-Booster+",
+      "name": "Game Booster +",
+      "category": "Alat",
+      "rating": "Belum ada rating",
+      "size": "7.8 MB",
+      "version": "Terbaru",
+      "description": "Aplikasi optimasi game (game booster) yang diklaim dapat meningkatkan performa CPU, GPU, RAM, dan jaringan. Menyediakan mode DEFAULT, ECO, dan BEAST untuk menyesuaikan tingkat boost.",
+      "features": [
+        "✓ Turbo Boost (hingga 4X)",
+        "✓ Mode DEFAULT / ECO / BEAST",
+        "✓ Optimasi CPU, GPU, RAM & jaringan",
+        "✓ AI engine untuk analisis performa real-time"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-c53ba314-f2a7-4c24-8a6c-053575f5754d.png",
+      "screenshot": "",
+      "download_url": "https://move2link.co/b4a5349"
+    },
+    {
+      "id": "Skuza-game-booster",
+      "name": "Skuza game booster ",
+      "category": "Alat",
+      "rating": "4.1",
+      "size": "49 MB",
+      "version": "Terbaru",
+      "description": "Aplikasi all-in-one untuk gamer: game launcher, GFX tool, instant replay recorder, crosshair overlay, dan in-game HUD. Sebagian fitur termasuk dalam SKUZA Premium.",
+      "features": [
+        "✓ Game Launcher",
+        "✓ GFX Tool (pengaturan grafis)",
+        "✓ Instant Replay (rekam 30 detik terakhir)",
+        "✓ Crosshair Overlay",
+        "✓ In-Game HUD (akses cepat)",
+        "✓ Pengaturan per-game (brightness, volume)"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-4bdddd11-13d0-4ee3-920e-7ccd12d026a8.png",
+      "screenshot": "",
+      "download_url": "https://move2link.co/73f48a0"
+    },
+    {
+      "id": "Stiker-Iy",
+      "name": "Stiker.ly",
+      "category": "Alat",
+      "rating": "4.7 (estimasi RuStore)",
+      "size": "119 MB",
+      "version": "3.2.3",
+      "description": "Aplikasi pembuat stiker animasi untuk WhatsApp dan Telegram. Versi gratis didukung iklan, sedangkan langganan premium menawarkan pengalaman tanpa iklan dan fitur lebih lengkap.",
+      "features": [
+        "✓ Bebas iklan (dengan langganan)",
+        "✓ Fitur pembuatan stiker lebih lengkap",
+        "✓ Kustomisasi teks pada stiker"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-6d1863c0-8a1b-42df-81c9-bf5e5c8f8f4e.jpg",
+      "screenshot": "",
+      "download_url": "https://move2link.co/6481797"
+    },
+    {
+      "id": "Ibis-pint-x",
+      "name": "Ibis pint x",
+      "category": "Desain/Menggambar ",
+      "rating": "4.5",
+      "size": "110 MB",
+      "version": "Terbaru",
+      "description": "Aplikasi menggambar digital populer. Versi X gratis dengan iklan. Keanggotaan Premium membuka fitur lanjutan seperti penyimpanan cloud, materi premium, dan ekspor CMYK.",
+      "features": [
+        "✓ 20GB penyimpanan cloud",
+        "✓ Materi Premium (brush, font, dll)",
+        "✓ Filter Tone Curve",
+        "✓ Fitur folder artwork",
+        "✓ Ekspor CMYK"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-8f033572-d502-48cc-beff-b31421ffd497.png",
+      "screenshot": "",
+      "download_url": "https://move2link.co/95c1f77"
+    },
+    {
+      "id": "Uc-browser",
+      "name": "Uc browser",
+      "category": "peralatan ",
+      "rating": "Belum ada rating",
+      "size": "136 MB",
+      "version": "Terbaru",
+      "description": "Browser mobile dengan fitur penghemat data, Ad Blocker, dan mode privat. Layanan berbayar (UC Drive & UC VPN) tersedia sebagai add-on.",
+      "features": [
+        "✓ Ad Blocker (blokir pop-up)",
+        "✓ Penghemat data (kompresi halaman)",
+        "✓ Secure VPN (perlu langganan)",
+        "✓ UC Drive (penyimpanan cloud, perlu langganan)",
+        "✓ Mode Incognito"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-5258835a-19f3-4683-93ed-db3adfffaf64.jpg",
+      "screenshot": "",
+      "download_url": "https://move2link.co/4746e3d"
+    },
+    {
+      "id": "Super-vpn",
+      "name": "Super VPN",
+      "category": "Alat/Proxy ",
+      "rating": "4.5 (estimasi Play Store)",
+      "size": "13 MB",
+      "version": "2.1.4 (SuperVPN Pro)",
+      "description": "Aplikasi VPN gratis dengan bandwidth dan waktu tanpa batas. Koneksi satu klik, enkripsi trafik, dan server cepat. Upgrade VIP menghilangkan iklan dan meningkatkan kecepatan.",
+      "features": [
+        "✓ Bebas iklan (VIP)",
+        "✓ Kecepatan VPN lebih cepat (VIP)",
+        "✓ Server premium (VIP)",
+        "✓ Performa lebih baik (VIP)",
+        "✓ Unlimited bandwidth & waktu (versi gratis)"
+      ],
+      "download_button_text": "Download ",
+      "icon": "https://cdn.phototourl.com/anon/2026-12-22-26e81334-12f6-4579-84a3-af827aa6c19e.jpg",
+      "screenshot": "",
+      "download_url": "https://move2link.co/4de680e"
+    },
+    {
+      "id": "Melolo",
+      "name": "Melolo",
+      "category": "Streming/Drama",
+      "version": "Terbaru",
+      "size": "83",
+      "rating": "4.4",
+      "download_button_text": "Download ",
+      "icon": "https://i.ibb.co.com/BHcnkrFC/IMG-20261223-WA0003.jpg",
+      "download_url": "https://move2link.co/8024557",
+      "description": "Trik rahasia agar melolo tidak ada iklan sama sekali",
+      "features": [
+        "No iklan",
+        "App original"
+      ]
+    },
+    {
+      "id": "RadReel",
+      "name": "RadReel",
+      "category": "Streming/Drama",
+      "version": "2.16.6",
+      "size": "68.23",
+      "rating": "4.5",
+      "download_url": "https://move2link.co/6111a53",
+      "description": "Nonton drama lengkap, semua fitur Premium terbuka, Login mengunakan Facebook bisa.",
+      "features": [
+        "No Iklan",
+        "Premium",
+        "Semua episode terbuka ",
+        "Login mengunakan Facebook"
+      ],
+      "icon": "https://i.ibb.co.com/svw18sRt/IMG-20261224-WA0002.jpg",
+      "screenshot": " https://i.ibb.co.com/HTgLPhbk/IMG-20261224-WA0001.jpg"
+    }
+  ]
+}
