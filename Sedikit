@@ -799,6 +799,23 @@
         "No iklan",
         "App original"
       ]
+    },
+    {
+      "id": "RadReel",
+      "name": "RadReel",
+      "category": "Streming/Drama",
+      "version": "2.16.6",
+      "size": "68.23",
+      "rating": "4.5",
+      "download_url": "https://move2link.co/6111a53",
+      "description": "Nonton drama lengkap, semua fitur Premium terbuka, Login mengunakan Facebook bisa.",
+      "features": [
+        "No Iklan",
+        "Premium",
+        "Semua episode terbuka ",
+        "Login mengunakan Facebook"
+      ],
+      "icon": "https://i.ibb.co.com/Y7wQVNSx/IMG-20261224-WA0000.jpg"
     }
   ]
 }
